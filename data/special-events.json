@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-11-27T17:31:00-06:00",
+  "updatedAt": "2026-11-28T11:38:13-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Santa Express",
-      "when": "27 Nov 6:00 pm - 7:15 pm",
-      "location": "Boone & Scenic Valley Railroad",
-      "url": "https://discoverames.com/events/santa-express-17/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Small Business Saturday Market",
       "when": "28 Nov 9:00 am - 2:00 pm",
@@ -75,6 +59,22 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Snow Magic Kick-Off",
+      "when": "03 Dec 5:00 pm - 8:00 pm",
+      "location": "Downtown Ames",
+      "url": "https://discoverames.com/events/snow-magic-kick-off-3/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
       "ageGroups": [
         "baby",
         "toddler",
