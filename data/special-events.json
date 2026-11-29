@@ -1,39 +1,7 @@
 {
-  "updatedAt": "2026-11-28T17:44:41-06:00",
+  "updatedAt": "2026-11-29T01:40:07-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Small Business Saturday Market",
-      "when": "28 Nov 9:00 am - 2:00 pm",
-      "location": "Sweet Caroline's Kitchen & Cocktails",
-      "url": "https://discoverames.com/events/small-business-saturday-market/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
-    {
-      "title": "Santa Express",
-      "when": "28 Nov 10:30 am - 7:15 pm",
-      "location": "Boone & Scenic Valley Railroad",
-      "url": "https://discoverames.com/events/santa-express-18/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Santa Express",
       "when": "29 Nov 1:00 pm - 4:45 pm",
