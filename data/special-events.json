@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-11-29T11:57:29-06:00",
+  "updatedAt": "2026-11-29T18:25:57-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Santa Express",
-      "when": "29 Nov 1:00 pm - 4:45 pm",
-      "location": "Boone & Scenic Valley Railroad",
-      "url": "https://discoverames.com/events/santa-express-19/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Denver Bierman & The Mile High Orchestra",
       "when": "02 Dec 7:00 pm",
