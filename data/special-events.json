@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:52:21-06:00",
+  "updatedAt": "2026-12-01T20:58:44-06:00",
   "windowDays": 120,
   "events": [
     {
@@ -29,6 +29,34 @@
       "endDate": "2026-12-03",
       "ageGroups": [
         "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Campustown Cocoa Crawl",
+      "when": "04 Dec 4:00 pm - 7:00 pm",
+      "location": "Campustown",
+      "url": "https://discoverames.com/events/campustown-cocoa-crawl/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "ageGroups": [
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Nature Playdates",
+      "when": "DEC 15 2026 10:00 AM",
+      "location": "McFarland Park",
+      "url": "https://www.mycountyparks.com/County/Story/Park/McFarland-Park/Events/29770/Nature-Playdates",
+      "source": "Story County",
+      "confidence": "主办方已核对",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "ageGroups": [
         "toddler",
         "preschool",
         "schoolage"
