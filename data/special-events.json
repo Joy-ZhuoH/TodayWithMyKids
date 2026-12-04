@@ -1,39 +1,7 @@
 {
-  "updatedAt": "2026-12-02T20:36:36-06:00",
+  "updatedAt": "2026-12-03T22:31:11-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Denver Bierman & The Mile High Orchestra",
-      "when": "02 Dec 7:00 pm",
-      "location": "Bethesda Lutheran Church",
-      "url": "https://discoverames.com/events/denver-bierman-the-mile-high-orchestra/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
-    {
-      "title": "Snow Magic Kick-Off",
-      "when": "03 Dec 5:00 pm - 8:00 pm",
-      "location": "Downtown Ames",
-      "url": "https://discoverames.com/events/snow-magic-kick-off-3/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Campustown Cocoa Crawl",
       "when": "04 Dec 4:00 pm - 7:00 pm",
