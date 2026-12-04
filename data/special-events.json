@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:31:11-06:00",
+  "updatedAt": "2026-12-04T09:01:04-06:00",
   "windowDays": 120,
   "events": [
     {
@@ -12,6 +12,22 @@
       "startDate": "2026-12-04",
       "endDate": "2026-12-04",
       "ageGroups": [
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Ten Minute Play Festival",
+      "when": "05 Dec",
+      "location": "Fisher Theater",
+      "url": "https://discoverames.com/events/ten-minute-play-festival-4/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
         "schoolage"
       ]
     },
