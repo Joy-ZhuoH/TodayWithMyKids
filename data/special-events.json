@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-07T22:27:35-06:00",
+  "updatedAt": "2026-12-08T12:44:11-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Good Company: Ames Women’s Choir presents “Lights of Hope” Holiday Concert",
-      "when": "07 Dec 7:00 pm - 8:30 pm",
-      "location": "St. Andrew's Lutheran Church",
-      "url": "https://discoverames.com/events/good-company-ames-womens-choir-presents-lights-of-hope-holiday-concert/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Choir Cantata",
       "when": "09 Dec 7:00 pm - 8:00 pm",
