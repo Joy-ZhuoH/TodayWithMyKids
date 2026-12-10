@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-09T15:19:18-06:00",
+  "updatedAt": "2026-12-10T08:34:12-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Choir Cantata",
-      "when": "09 Dec 7:00 pm - 8:00 pm",
-      "location": "Memorial Lutheran Church and Student Center",
-      "url": "https://discoverames.com/events/choir-cantata/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Coffee Chat: Early Ames Canadian Connections",
       "when": "11 Dec 9:30 am - 11:00 am",
@@ -59,6 +43,22 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Fonduementals: Chocolate, Cheese & Wine",
+      "when": "16 Dec 5:30 pm - 7:00 pm",
+      "location": "Wheatsfield Co-op",
+      "url": "https://discoverames.com/events/fonduementals-chocolate-cheese-wine/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
       "ageGroups": [
         "baby",
         "toddler",
