@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-11T01:39:12-06:00",
+  "updatedAt": "2026-12-11T20:35:06-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Coffee Chat: Early Ames Canadian Connections",
-      "when": "11 Dec 9:30 am - 11:00 am",
-      "location": "Ames History Museum",
-      "url": "https://discoverames.com/events/coffee-chat-early-ames-canadian-connections-3/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Memories, Music, and Mistletoe",
       "when": "11 Dec 7:30 pm",
@@ -43,22 +27,6 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
-    {
-      "title": "Fonduementals: Chocolate, Cheese & Wine",
-      "when": "16 Dec 5:30 pm - 7:00 pm",
-      "location": "Wheatsfield Co-op",
-      "url": "https://discoverames.com/events/fonduementals-chocolate-cheese-wine/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
       "ageGroups": [
         "baby",
         "toddler",
