@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-11T20:35:06-06:00",
+  "updatedAt": "2026-12-12T12:30:42-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Memories, Music, and Mistletoe",
-      "when": "11 Dec 7:30 pm",
-      "location": "Tye Recital Hall",
-      "url": "https://discoverames.com/events/memories-music-and-mistletoe/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Ames Main Street Holiday Farmers’ Market",
       "when": "12 Dec 9:00 am - 2:00 pm",
@@ -27,6 +11,22 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Fonduementals: Chocolate, Cheese & Wine",
+      "when": "16 Dec 5:30 pm - 7:00 pm",
+      "location": "Wheatsfield Co-op",
+      "url": "https://discoverames.com/events/fonduementals-chocolate-cheese-wine/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
       "ageGroups": [
         "baby",
         "toddler",
