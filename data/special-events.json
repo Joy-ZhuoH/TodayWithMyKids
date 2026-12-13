@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-12T12:30:42-06:00",
+  "updatedAt": "2026-12-13T03:09:37-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Ames Main Street Holiday Farmers’ Market",
-      "when": "12 Dec 9:00 am - 2:00 pm",
-      "location": "Quality Inn & Suites",
-      "url": "https://discoverames.com/events/ames-main-street-holiday-farmers-market-8/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Fonduementals: Chocolate, Cheese & Wine",
       "when": "16 Dec 5:30 pm - 7:00 pm",
@@ -27,6 +11,38 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Family Winter Solstice Pajama Party",
+      "when": "19 Dec 3:00 pm - 5:00 pm",
+      "location": "Reiman Gardens",
+      "url": "https://discoverames.com/events/family-winter-solstice-pajama-party/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Stranger Than Fiction",
+      "when": "19 Dec 7:00 pm",
+      "location": "Alluvial Brewing",
+      "url": "https://discoverames.com/events/stranger-than-fiction/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
       "ageGroups": [
         "baby",
         "toddler",
