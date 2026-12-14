@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:05:25-06:00",
+  "updatedAt": "2026-12-14T13:36:31-06:00",
   "windowDays": 120,
   "events": [
     {
@@ -43,6 +43,38 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Cirque Dreams Holidaze",
+      "when": "20 Dec 6:00 pm",
+      "location": "Stephens Auditorium",
+      "url": "https://discoverames.com/events/cirque-dreams-holidaze/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Hidden Candy Cane Hike",
+      "when": "21 Dec 12:00 pm - 4:00 pm",
+      "location": "McFarland Park",
+      "url": "https://discoverames.com/events/hidden-candy-cane-hike-3/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
       "ageGroups": [
         "baby",
         "toddler",
