@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:28:22-06:00",
+  "updatedAt": "2026-12-16T02:41:14-06:00",
   "windowDays": 120,
   "events": [
     {
@@ -77,21 +77,6 @@
       "endDate": "2026-12-21",
       "ageGroups": [
         "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
-    {
-      "title": "Nature Playdates",
-      "when": "DEC 15 2026 10:00 AM",
-      "location": "McFarland Park",
-      "url": "https://www.mycountyparks.com/County/Story/Park/McFarland-Park/Events/29770/Nature-Playdates",
-      "source": "Story County",
-      "confidence": "主办方已核对",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "ageGroups": [
         "toddler",
         "preschool",
         "schoolage"
