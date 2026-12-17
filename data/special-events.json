@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-16T19:48:38-06:00",
+  "updatedAt": "2026-12-17T04:02:45-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Fonduementals: Chocolate, Cheese & Wine",
-      "when": "16 Dec 5:30 pm - 7:00 pm",
-      "location": "Wheatsfield Co-op",
-      "url": "https://discoverames.com/events/fonduementals-chocolate-cheese-wine/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Family Winter Solstice Pajama Party",
       "when": "19 Dec 3:00 pm - 5:00 pm",
