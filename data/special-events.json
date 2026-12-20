@@ -1,39 +1,7 @@
 {
-  "updatedAt": "2026-12-19T11:10:52-06:00",
+  "updatedAt": "2026-12-20T06:35:26-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Family Winter Solstice Pajama Party",
-      "when": "19 Dec 3:00 pm - 5:00 pm",
-      "location": "Reiman Gardens",
-      "url": "https://discoverames.com/events/family-winter-solstice-pajama-party/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
-    {
-      "title": "Stranger Than Fiction",
-      "when": "19 Dec 7:00 pm",
-      "location": "Alluvial Brewing",
-      "url": "https://discoverames.com/events/stranger-than-fiction/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Cirque Dreams Holidaze",
       "when": "20 Dec 6:00 pm",
@@ -59,6 +27,22 @@
       "confidence": "亲子线索 · 请核对",
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
+      "ageGroups": [
+        "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Noon Year’s Eve Party",
+      "when": "31 Dec 11:00 am - 12:00 pm",
+      "location": "Ames Public Library",
+      "url": "https://discoverames.com/events/noon-years-eve-party-3/",
+      "source": "Discover Ames",
+      "confidence": "亲子线索 · 请核对",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
       "ageGroups": [
         "baby",
         "toddler",
