@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-21T20:43:46-06:00",
+  "updatedAt": "2026-12-22T19:28:10-06:00",
   "windowDays": 120,
   "events": [
-    {
-      "title": "Hidden Candy Cane Hike",
-      "when": "21 Dec 12:00 pm - 4:00 pm",
-      "location": "McFarland Park",
-      "url": "https://discoverames.com/events/hidden-candy-cane-hike-3/",
-      "source": "Discover Ames",
-      "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
-      "ageGroups": [
-        "baby",
-        "toddler",
-        "preschool",
-        "schoolage"
-      ]
-    },
     {
       "title": "Noon Year’s Eve Party",
       "when": "31 Dec 11:00 am - 12:00 pm",
