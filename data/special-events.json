@@ -1,18 +1,33 @@
 {
-  "updatedAt": "2026-12-31T11:19:14-06:00",
+  "updatedAt": "2027-01-01T01:12:16-06:00",
   "windowDays": 120,
   "events": [
     {
-      "title": "Noon Year’s Eve Party",
-      "when": "31 Dec 11:00 am - 12:00 pm",
-      "location": "Ames Public Library",
-      "url": "https://discoverames.com/events/noon-years-eve-party-3/",
+      "title": "Daisy’s After Dark: Hot Dogs & High Heels",
+      "when": "23 Jan 10:00 pm",
+      "location": "Daisy's Dog House",
+      "url": "https://discoverames.com/events/daisys-after-dark-hot-dogs-high-heels/",
       "source": "Discover Ames",
       "confidence": "亲子线索 · 请核对",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
       "ageGroups": [
         "baby",
+        "toddler",
+        "preschool",
+        "schoolage"
+      ]
+    },
+    {
+      "title": "Nature Playdates",
+      "when": "JAN 19 2027 10:00 AM",
+      "location": "McFarland Park",
+      "url": "https://www.mycountyparks.com/County/Story/Park/McFarland-Park/Events/29774/Nature-Playdates",
+      "source": "Story County",
+      "confidence": "主办方已核对",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "ageGroups": [
         "toddler",
         "preschool",
         "schoolage"
